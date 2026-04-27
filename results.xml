@@ -1,0 +1,11 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="14.304770000000019">
+<testsuite name="searchUser.spec.js" timestamp="2026-04-27T16:22:41.707Z" hostname="chromium" tests="1" failures="0" skipped="0" time="12.548" errors="0">
+<testcase name="TES3_Verify user is able to search for the user" classname="searchUser.spec.js" time="12.548">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\searchUser-TES3-Verify-user-is-able-to-search-for-the-user-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

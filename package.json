@@ -4,7 +4,12 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.57.0",
-    "@types/node": "^25.0.6"
+    "@types/node": "^25.0.6",
+    "axios": "^1.15.1"
   },
-  "scripts": {}
+  "scripts": {
+    "test": "npx playwright test && bugasura UPLOAD_RESULTS D:\\PW\\playwright\\results.xml --api_key 473a6422990b533e60ba283c89ca51e4548038cf --team_id 102549 --project_id 136533 --server live --testrun_id 154336 && npx playwright show-report",
+    "upload": "bugasura UPLOAD_RESULTS D:\\PW\\playwright\\results.xml --api_key 473a6422990b533e60ba283c89ca51e4548038cf --team_id 102549 --project_id 136533 --server live --testrun_id 154336",
+    "show": "npx playwright show-report"
+  }
 }
