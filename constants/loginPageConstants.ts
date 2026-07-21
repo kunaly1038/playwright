@@ -1,6 +1,7 @@
 export const LoginPageConstants = {
     username: 'Admin',
     password: 'admin123', 
+    Admin : 'Admin',
     panelList : 
     ['Admin',
     'PIM',

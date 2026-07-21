@@ -89,37 +89,5 @@ export default class LoginPage extends BasePage {
 
     await expect(this.locators.loginPanel()).toBeVisible();
   }
-
-  /**
-   * 
-   */
-  async searchUser(){
-    Logger.info('Click on Admin menu');
-    await this.actions.click(this.locators.clickSideMenu('Admin'));
-
-    Logger.info('Enter the user name');
-    await this.actions.fill(this.locators.enterUserNameSearch(), 'Admin');
-
-    Logger.info('Select user role as ESS');
-    await this.actions.click(this.locators.userRoleDropdown());
-    await this.actions.click(this.locators.selectUserRole('Admin'));
-
-    // Logger.info('Enter employee name as John Smith');
-    // await this.actions.click(this.locators.enterEmployeeNameSearch());
-    // await this.actions.fill(this.locators.enterEmployeeNameSearch(), 'John Smith');
-
-    Logger.info('Select user status as Enabled');
-    await this.actions.click(this.locators.clickUserStatus());
-    await this.actions.click(this.locators.selectUserStatus('Enabled'));
-
-    Logger.info('Click on search button');
-    await this.actions.click(this.locators.clickSearchButton());
-    await this.page.waitForTimeout(2000);
-
-
-    Logger.info('Verify the search result');
-    const searchResult = await this.actions.getText(this.locators.getUserSearchResult());
-    await expect(searchResult).toBe('Admin');
-
-  }
+  
 }

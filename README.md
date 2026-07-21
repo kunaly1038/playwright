@@ -50,3 +50,10 @@ npm install
 npx playwright install
 npm test
 
+
+## Running test scripts
+npx playwright test tests/searchUser.spec.ts:5 
+npx playwright test -g "TES3_Verify user is able to search for the user"
+npx playwright test tests/searchUser.spec.ts
+
+setTimeout(() => { debugger; }, 5000);

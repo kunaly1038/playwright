@@ -66,9 +66,9 @@ export default class LoginLocators extends BaseLocators {
    * @param menuName Enter the Menu name
    * @returns 
    */
-  clickSideMenu(menuName: string): Locator{{
+  clickSideMenu(menuName: string): Locator {
     return this.page.locator(`//*[contains(@class,"oxd-main-menu-item")]//*[text()="${menuName}"]`);
-  }}
+  }
 
   /**
    * 
